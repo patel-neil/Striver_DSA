@@ -432,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/patel-neil/Striver_DSA/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/patel-neil/Striver_DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/patel-neil/Striver_DSA/tree/master/2516-take-k-of-each-character-from-left-and-right) |
+| [3110-score-of-a-string](https://github.com/patel-neil/Striver_DSA/tree/master/3110-score-of-a-string) |
 | [3248-snake-in-matrix](https://github.com/patel-neil/Striver_DSA/tree/master/3248-snake-in-matrix) |
 ## Stack
 |  |
