@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/patel-neil/Striver_DSA/tree/master/0658-find-k-closest-elements) |
 | [0706-design-hashmap](https://github.com/patel-neil/Striver_DSA/tree/master/0706-design-hashmap) |
 | [0735-asteroid-collision](https://github.com/patel-neil/Striver_DSA/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/patel-neil/Striver_DSA/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/patel-neil/Striver_DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/patel-neil/Striver_DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/patel-neil/Striver_DSA/tree/master/0875-koko-eating-bananas) |
@@ -456,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/patel-neil/Striver_DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/patel-neil/Striver_DSA/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/patel-neil/Striver_DSA/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/patel-neil/Striver_DSA/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/patel-neil/Striver_DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [1472-design-browser-history](https://github.com/patel-neil/Striver_DSA/tree/master/1472-design-browser-history) |
 | [2104-sum-of-subarray-ranges](https://github.com/patel-neil/Striver_DSA/tree/master/2104-sum-of-subarray-ranges) |
@@ -557,6 +559,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/patel-neil/Striver_DSA/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/patel-neil/Striver_DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/patel-neil/Striver_DSA/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/patel-neil/Striver_DSA/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/patel-neil/Striver_DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/patel-neil/Striver_DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Range Minimum/Maximum Query
