@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/patel-neil/Striver_DSA/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/patel-neil/Striver_DSA/tree/master/0029-divide-two-integers) |
+| [0062-unique-paths](https://github.com/patel-neil/Striver_DSA/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/patel-neil/Striver_DSA/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/patel-neil/Striver_DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/patel-neil/Striver_DSA/tree/master/0070-climbing-stairs) |
@@ -316,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/patel-neil/Striver_DSA/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/patel-neil/Striver_DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/patel-neil/Striver_DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/patel-neil/Striver_DSA/tree/master/0085-maximal-rectangle) |
 | [0198-house-robber](https://github.com/patel-neil/Striver_DSA/tree/master/0198-house-robber) |
@@ -566,4 +568,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/patel-neil/Striver_DSA/tree/master/0084-largest-rectangle-in-histogram) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/patel-neil/Striver_DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
