@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/patel-neil/Striver_DSA/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/patel-neil/Striver_DSA/tree/master/0042-trapping-rain-water) |
 | [0059-spiral-matrix-ii](https://github.com/patel-neil/Striver_DSA/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/patel-neil/Striver_DSA/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/patel-neil/Striver_DSA/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/patel-neil/Striver_DSA/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/patel-neil/Striver_DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/patel-neil/Striver_DSA/tree/master/0059-spiral-matrix-ii) |
+| [0063-unique-paths-ii](https://github.com/patel-neil/Striver_DSA/tree/master/0063-unique-paths-ii) |
 | [0074-search-a-2d-matrix](https://github.com/patel-neil/Striver_DSA/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/patel-neil/Striver_DSA/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/patel-neil/Striver_DSA/tree/master/0240-search-a-2d-matrix-ii) |
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/patel-neil/Striver_DSA/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/patel-neil/Striver_DSA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/patel-neil/Striver_DSA/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/patel-neil/Striver_DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/patel-neil/Striver_DSA/tree/master/0085-maximal-rectangle) |
 | [0198-house-robber](https://github.com/patel-neil/Striver_DSA/tree/master/0198-house-robber) |
